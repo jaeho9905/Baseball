@@ -1,0 +1,34 @@
+# Unreal Engine
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled source
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Plugins Binaries/Intermediate
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Content 안의 대용량 에셋은 Git LFS 사용 권장
+# *.uasset
+# *.umap
